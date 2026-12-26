@@ -1,0 +1,13 @@
+{
+  "name": "cutieee",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/w/*"]
+  },
+  "kv_namespaces": [
+    { "binding": "WISHES", "id": "6f484e78135e43969a3b63fc0ac6365b" }
+  ]
+}
